@@ -59,6 +59,7 @@ export function DetailsStep({ state, dispatch }: StepProps) {
 
   const failing = ORDER.filter((k) => errors[k])
   const numeric = doc.type === 'aadhaar' || doc.type === 'emirates_id'
+  const hasChecksum = doc.type === 'aadhaar' || doc.type === 'emirates_id' || doc.type === 'national_id'
 
   return (
     <form onSubmit={submit} noValidate>
@@ -145,7 +146,7 @@ export function DetailsStep({ state, dispatch }: StepProps) {
       </Field>
 
       <button type="button" className="link-btn" onClick={fillSample}>
-        Fill sample data (valid {doc.idLabel} checksum)
+        Fill sample data{hasChecksum ? ` (passes the ${doc.idLabel} checksum)` : ''}
       </button>
 
       <Actions>

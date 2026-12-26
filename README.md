@@ -6,7 +6,7 @@ photograph their ID and take a selfie.
 
 > Demo only. Not affiliated with AiPrise. Uses generated "specimen" documents; no data leaves the browser.
 
-**Live demo:** _add your deployed link here_ · **Time to try:** about 2 minutes (every step has a "try a sample" button)
+**Live demo:** https://prakashjha06.github.io/kyc-onboarding-flow/ · **Time to try:** about 2 minutes (every step has a "try a sample" button)
 
 ## The problem I focused on
 
